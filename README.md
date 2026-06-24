@@ -1,5 +1,5 @@
 # Transaction Ranking System
-
+short video link about this project: https://drive.google.com/file/d/1ed8-9Ab-ocTLNaaZ4OhXMLV91GWDVnJR/view?usp=sharing
 ## How to Run the Project
 1. Install Python 3.9 or higher.
 2. Install the required dependencies: `pip install -r requirements.txt`
